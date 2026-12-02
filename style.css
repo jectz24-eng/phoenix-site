@@ -221,7 +221,7 @@ section{position:relative;overflow-x:clip}
   font-size:clamp(16px,1.3vw,19px);line-height:1.55;color:var(--cream);
   max-width:34em;font-weight:500;
 }
-.hero-cta{margin:0 0 clamp(22px,2.6vw,30px)}
+.hero-cta{margin:0 0 clamp(22px,2.6vw,30px);display:flex;flex-wrap:wrap;align-items:center;gap:clamp(12px,1.4vw,18px)}
 
 .ca{
   display:flex;align-items:stretch;gap:0;max-width:560px;
