@@ -3,11 +3,11 @@
 window.PHOENIX = {
   ticker: "PHOENIX",
   name: "Phoenix",
-  ca: "",                 // full mint address once launched
+  ca: "GPViTxvvKMCZu4ADH3cYHgU7nNMRxBJm2pLnc7TZwphx",                 // full mint address once launched
   pair: "",               // dexscreener pair address (solana), optional; auto-resolved from ca
   links: {
     x: "https://x.com/phoenixS0L",
-    buy: "",              // pump.fun / jup / fomo link
+    buy: "https://jup.ag/swap/SOL-GPViTxvvKMCZu4ADH3cYHgU7nNMRxBJm2pLnc7TZwphx",  // swap route, works the moment a pool exists
     dex: ""               // dexscreener link
   }
 };

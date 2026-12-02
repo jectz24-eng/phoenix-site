@@ -322,13 +322,24 @@
 
   function fitCA() {
     if (!CA || !caText) return;
+    /* always start from the full address at the natural size */
+    caText.textContent = CA;
     caText.style.fontSize = '';
     var size = parseFloat(getComputedStyle(caText).fontSize) || 13;
     var guard = 0;
-    while (caText.scrollWidth > caText.clientWidth + 1 && size > 9 && guard++ < 30) {
+    while (caText.scrollWidth > caText.clientWidth + 1 && size > 10 && guard++ < 30) {
       size -= 0.5;
       caText.style.fontSize = size + 'px';
     }
+    /* narrow screens: shorten the middle rather than clipping the end.
+       Copy still puts the complete address on the clipboard. */
+    var keep = CA.length;
+    while (caText.scrollWidth > caText.clientWidth + 1 && keep > 12) {
+      keep -= 2;
+      var head = Math.ceil(keep / 2), tail = keep - head;
+      caText.textContent = CA.slice(0, head) + '\u2026' + CA.slice(CA.length - tail);
+    }
+    caText.title = CA;
   }
 
   /* ── buy buttons ────────────────────────────────────────── */
