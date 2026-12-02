@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHOENIX ($PHOENIX) &middot; One hundred million in annual gross profit</title>
+<meta name="description" content="PHOENIX is a Solana memecoin named after the new benchmark for AI startups: one hundred million dollars in annual gross profit, held for at least a year.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ultra&family=Inter+Tight:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- scroll driven colour temperature: deep ember at the top, bright gold at the close -->
+<div class="field f1" id="f1" aria-hidden="true"></div>
+<div class="field f2" id="f2" aria-hidden="true"></div>
+<div class="field f3" id="f3" aria-hidden="true"></div>
+
+<!-- pinned live market strip -->
+<div class="strip" id="strip">
+  <div class="strip-in">
+    <span class="smark" aria-hidden="true"><img src="img/badge.png" alt="" width="64" height="64"></span>
+    <div class="scell">
+      <span class="slab">MARKET CAP</span>
+      <span class="sval" id="sCap">loading</span>
+    </div>
+    <i class="sdiv" aria-hidden="true"></i>
+    <div class="scell">
+      <span class="slab">24H CHANGE</span>
+      <span class="sval" id="sChg">loading</span>
+    </div>
+    <i class="sdiv wide" aria-hidden="true"></i>
+    <div class="scell wide">
+      <span class="slab">NETWORK</span>
+      <span class="sval gold">SOLANA</span>
+    </div>
+  </div>
+</div>
+
+<!-- sticker nav -->
+<nav class="sticker" id="sticker" aria-label="Sections">
+  <button type="button" data-go="top" class="on">HOME</button>
+  <button type="button" data-go="story">STORY</button>
+  <button type="button" data-go="ladder">LADDER</button>
+  <button type="button" data-go="market">MARKET</button>
+  <button type="button" data-go="buy">BUY</button>
+</nav>
+
+<main>
+
+<!-- ───────────────────────────── HERO ───────────────────────────── -->
+<section class="hero" id="top">
+  <div class="heat" aria-hidden="true"><i></i><i></i></div>
+  <canvas class="embers" id="embers" aria-hidden="true"></canvas>
+
+  <div class="hero-wrap">
+    <div class="hero-copy">
+      <p class="chip" data-reveal>$PHOENIX <i>ON SOLANA</i></p>
+      <h1 class="wordmark" data-reveal>PHOENIX</h1>
+      <div class="slab-plate" data-reveal>
+        <p>ONE HUNDRED MILLION IN ANNUAL GROSS PROFIT</p>
+      </div>
+      <p class="hero-line" data-reveal>The new benchmark for AI startups, minted on Solana.</p>
+      <div class="hero-cta" data-reveal>
+        <a class="btn big" data-buy>BUY $PHOENIX</a>
+      </div>
+      <div class="ca" data-reveal>
+        <span class="ca-label">CONTRACT</span>
+        <span class="ca-addr" id="caText">not launched yet</span>
+        <button class="ca-copy" id="caCopy" type="button" disabled>COPY</button>
+      </div>
+    </div>
+
+    <div class="hero-bird" data-reveal>
+      <div class="bird-fly" id="birdFly">
+        <img class="bird-img" src="img/fly.webp"
+             alt="The PHOENIX mascot in full flight, wings spread and tail streaming fire"
+             width="1400" height="732" fetchpriority="high" decoding="async">
+      </div>
+    </div>
+  </div>
+
+  <p class="scroll-cue" aria-hidden="true">SCROLL</p>
+</section>
+
+<!-- band -->
+<div class="band orange" data-speed="26" aria-hidden="true"><div class="band-row"><span>RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; </span><span>RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; </span></div></div>
+
+<!-- ─────────────────── WHAT IS A PHOENIX (dark) ─────────────────── -->
+<section class="story" id="story">
+  <div class="wrap">
+    <h2 class="h-out" data-reveal>WHAT IS A PHOENIX</h2>
+    <p class="answer" data-reveal>A startup that clears one hundred million dollars in annual gross profit, and keeps clearing it.</p>
+    <div class="cols">
+      <p data-reveal>On 1 December 2026 Business Insider reported a new yardstick for the AI era. RBC Capital Markets analyst Rishi Jaluria proposed the phoenix: one hundred million dollars in annual gross profit, ideally sustained for at least a year.</p>
+      <p data-reveal>It is a harder bar than it sounds. AI companies run at roughly 25 percent gross margin where classic software runs near 75 percent, so a phoenix needs about 400 million dollars of revenue to get there. The old software route needed about 135 million.</p>
+      <p data-reveal>Nearly 1,700 unicorns existed as of Q3 and about 40 percent of them are AI companies. Legal AI startup Legora reached 100 million dollars in annual revenue in roughly 18 months, against an average of 7.5 years for the Bessemer Cloud 100.</p>
+    </div>
+    <p class="src" data-reveal>Source: Business Insider, 1 December 2026. Benchmark proposed by analyst Rishi Jaluria, RBC Capital Markets. Margin figures from Bessemer.</p>
+  </div>
+</section>
+
+<!-- band -->
+<div class="band gold" data-speed="38" aria-hidden="true"><div class="band-row rev"><span>ONE HUNDRED MILLION IN ANNUAL GROSS PROFIT &nbsp;&bull;&nbsp; ONE HUNDRED MILLION IN ANNUAL GROSS PROFIT &nbsp;&bull;&nbsp; ONE HUNDRED MILLION IN ANNUAL GROSS PROFIT &nbsp;&bull;&nbsp; </span><span>ONE HUNDRED MILLION IN ANNUAL GROSS PROFIT &nbsp;&bull;&nbsp; ONE HUNDRED MILLION IN ANNUAL GROSS PROFIT &nbsp;&bull;&nbsp; ONE HUNDRED MILLION IN ANNUAL GROSS PROFIT &nbsp;&bull;&nbsp; </span></div></div>
+
+<!-- ───────────────────────── THE NUMBERS ────────────────────────── -->
+<section class="nums" id="nums">
+  <div class="wrap">
+    <h2 class="h-solid" data-reveal>THE SHAPE OF THE BAR</h2>
+    <div class="num-grid">
+      <div class="num" data-reveal>
+        <span class="n" data-count="100" data-prefix="$" data-suffix="M">$0M</span>
+        <span class="nl">Annual gross profit a phoenix has to clear</span>
+      </div>
+      <div class="num" data-reveal>
+        <span class="n" data-count="400" data-prefix="$" data-suffix="M">$0M</span>
+        <span class="nl">Revenue that takes at about 25 percent margin</span>
+      </div>
+      <div class="num" data-reveal>
+        <span class="n" data-count="25" data-suffix="%">0%</span>
+        <span class="nl">Gross margin AI companies run at today</span>
+      </div>
+      <div class="num" data-reveal>
+        <span class="n" data-count="1700" data-group="1">0</span>
+        <span class="nl">Unicorns counted as of Q3</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- band -->
+<div class="band cream" data-speed="21" aria-hidden="true"><div class="band-row"><span>BURN BRIGHTER &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; BURN BRIGHTER &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; BURN BRIGHTER &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; BURN BRIGHTER &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; </span><span>BURN BRIGHTER &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; BURN BRIGHTER &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; BURN BRIGHTER &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; BURN BRIGHTER &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; </span></div></div>
+
+<!-- ──────────────────────── MASCOT FEATURE ──────────────────────── -->
+<section class="bird" id="bird">
+  <div class="wrap split">
+    <div class="split-art" data-reveal>
+      <img src="img/fly.webp" alt="The PHOENIX mascot flying, full wingspan and trailing tail feathers" width="1400" height="732" loading="lazy" decoding="async">
+    </div>
+    <div class="split-copy" data-reveal>
+      <h2 class="h-solid tight">A HARDER<br>BAR THAN<br>IT LOOKS</h2>
+      <p>At about 25 percent gross margin a phoenix has to push near 400 million dollars of revenue before the profit line clears one hundred million. Classic software cleared the same bar on about 135 million.</p>
+      <p>That is the whole idea behind the name. Not the raise, not the valuation, the part that is left over once the compute bill is paid.</p>
+      <button class="btn ghost" type="button" data-go="ladder">SEE THE LADDER</button>
+    </div>
+  </div>
+</section>
+
+<!-- band -->
+<div class="band ink" data-speed="33" aria-hidden="true"><div class="band-row rev"><span>MINTED ON SOLANA &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; MINTED ON SOLANA &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; MINTED ON SOLANA &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; </span><span>MINTED ON SOLANA &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; MINTED ON SOLANA &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; MINTED ON SOLANA &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; </span></div></div>
+
+<!-- ────────────────────────── THE LADDER ────────────────────────── -->
+<section class="ladder" id="ladder">
+  <div class="wrap">
+    <h2 class="h-solid" data-reveal>THREE RUNGS</h2>
+    <div class="rungs">
+      <div class="rung" data-reveal>
+        <span class="rnum">01</span>
+        <span class="rname">UNICORN</span>
+        <span class="rval">$1B private valuation</span>
+        <span class="rnote">The trophy of the last cycle. Paper, not profit.</span>
+      </div>
+      <div class="rung" data-reveal>
+        <span class="rnum">02</span>
+        <span class="rname">CENTAUR</span>
+        <span class="rval">$100M annual revenue</span>
+        <span class="rnote">Proof that people pay. It says nothing about margin.</span>
+      </div>
+      <div class="rung hot" data-reveal>
+        <span class="rnum">03</span>
+        <span class="rname">PHOENIX</span>
+        <span class="rval">$100M annual gross profit</span>
+        <span class="rnote">Held for at least a year. The rung this coin is named after.</span>
+        <span class="rtag">THIS ONE</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ────────────────────────── LIVE MARKET ───────────────────────── -->
+<section class="market" id="market">
+  <div class="wrap">
+    <h2 class="h-solid" data-reveal>LIVE MARKET</h2>
+    <div class="cells">
+      <div class="cell" data-reveal><span class="clab">PRICE</span><span class="cval" id="mPrice">loading</span></div>
+      <div class="cell" data-reveal><span class="clab">MARKET CAP</span><span class="cval" id="mCap">loading</span></div>
+      <div class="cell" data-reveal><span class="clab">24H CHANGE</span><span class="cval" id="mChg">loading</span></div>
+      <div class="cell" data-reveal><span class="clab">LIQUIDITY</span><span class="cval" id="mLiq">loading</span></div>
+    </div>
+    <p class="note" id="mNote" data-reveal>Reading the market.</p>
+  </div>
+</section>
+
+<!-- band -->
+<div class="band orange" data-speed="29" aria-hidden="true"><div class="band-row"><span>RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; </span><span>RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; RISE AGAIN &nbsp;&bull;&nbsp; $PHOENIX &nbsp;&bull;&nbsp; </span></div></div>
+
+<!-- ────────────────────────── FOUR STEPS ────────────────────────── -->
+<section class="buy" id="buy">
+  <div class="wrap">
+    <h2 class="h-solid" data-reveal>FOUR STEPS</h2>
+    <div class="steps">
+      <div class="step" data-reveal><b>01</b><h3>GET A WALLET</h3><p>Install a Solana wallet such as Phantom and fund it with SOL.</p></div>
+      <div class="step" data-reveal><b>02</b><h3>COPY THE CONTRACT</h3><p>Take the address from the contract box at the top of this page.</p></div>
+      <div class="step" data-reveal><b>03</b><h3>SWAP</h3><p>Paste it into your wallet swap, or open the buy link below.</p></div>
+      <div class="step" data-reveal><b>04</b><h3>CHECK YOUR WALLET</h3><p>Confirm the swap, then check that $PHOENIX shows up in your balance.</p></div>
+    </div>
+    <div class="buy-cta" data-reveal><a class="btn big" data-buy>BUY $PHOENIX</a></div>
+  </div>
+</section>
+
+<!-- ───────────────────────────── CLOSE ──────────────────────────── -->
+<section class="end" id="end">
+  <div class="wrap end-in">
+    <img class="end-badge" src="img/badge.png" alt="PHOENIX mascot badge" width="640" height="640" loading="lazy" decoding="async" data-reveal>
+    <p class="end-name" data-reveal>PHOENIX</p>
+    <p class="end-line" data-reveal>Named after the bar, not the promise.</p>
+    <div class="social" data-reveal>
+      <a class="sbtn" data-link="x">X</a>
+      <a class="sbtn" data-link="telegram">TELEGRAM</a>
+      <a class="sbtn" data-link="dex">CHART</a>
+      <a class="sbtn hot" data-buy>BUY $PHOENIX</a>
+    </div>
+    <p class="risk" data-reveal>A memecoin has no intrinsic value and no expectation of return. $PHOENIX is a community token named after a benchmark, not a claim about any company.</p>
+    <p class="mini" data-reveal>&copy; 2026 PHOENIX &nbsp;&bull;&nbsp; $PHOENIX on Solana</p>
+  </div>
+</section>
+
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
