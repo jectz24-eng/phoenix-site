@@ -144,10 +144,10 @@ section{position:relative;overflow-x:clip}
 .btn:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--ink);background:var(--cream)}
 .btn:active{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
 .btn.ghost{
-  background:transparent;color:var(--cream);border-color:var(--cream);
-  box-shadow:6px 6px 0 rgba(20,10,18,.75);font-size:clamp(15px,1.3vw,18px);padding:12px 24px;
+  background:var(--ink);color:var(--cream);border-color:var(--ink);
+  box-shadow:7px 7px 0 rgba(20,10,18,.5);font-size:clamp(16px,1.4vw,20px);padding:14px 28px;
 }
-.btn.ghost:hover{background:var(--gold);color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--cream);color:var(--ink);border-color:var(--ink)}
 
 /* reveals: opacity first, tiny rise on small blocks only */
 [data-reveal]{opacity:.001;transition:opacity .6s cubic-bezier(.2,.7,.2,1),translate .6s cubic-bezier(.2,.7,.2,1)}
