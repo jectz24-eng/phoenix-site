@@ -6,7 +6,7 @@ window.PHOENIX = {
   ca: "",                 // full mint address once launched
   pair: "",               // dexscreener pair address (solana), optional; auto-resolved from ca
   links: {
-    x: "",                // https://x.com/...
+    x: "https://x.com/phoenixS0L",
     telegram: "",
     buy: "",              // pump.fun / jup / fomo link
     dex: ""               // dexscreener link
